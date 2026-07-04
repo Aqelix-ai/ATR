@@ -1,0 +1,15 @@
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/ament_index/resource_index/package_run_dependencies/atr_description
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/ament_index/resource_index/parent_prefix_path/atr_description
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/environment/ament_prefix_path.sh
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/environment/ament_prefix_path.dsv
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/environment/path.sh
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/environment/path.dsv
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/local_setup.bash
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/local_setup.sh
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/local_setup.zsh
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/local_setup.dsv
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/package.dsv
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/ament_index/resource_index/packages/atr_description
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/cmake/atr_descriptionConfig.cmake
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/cmake/atr_descriptionConfig-version.cmake
+/home/aqelix/Aurora-Tower-Robot/atr_ws/install/atr_description/share/atr_description/package.xml

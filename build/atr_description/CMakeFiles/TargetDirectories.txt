@@ -1,0 +1,9 @@
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/uninstall.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/atr_description_uninstall.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/test.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/edit_cache.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/rebuild_cache.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/list_install_components.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/install.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/install/local.dir
+/home/aqelix/Aurora-Tower-Robot/atr_ws/build/atr_description/CMakeFiles/install/strip.dir
